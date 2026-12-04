@@ -41,12 +41,12 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/title-3-dark.svg">
-  <img width="100%" src="./assets/title-3-light.svg" alt="GitHub Activity">
+  <img width="100%" src="./assets/title-3-light.svg" alt="Featured Projects">
 </picture>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Day-Raval&hide_border=true&border_radius=12&background=14121B&stroke=2B2735&ring=F2B544&fire=E0704F&currStreakNum=F4EFE6&sideNums=F4EFE6&currStreakLabel=F2B544&sideLabels=A7A0B0&dates=A7A0B0">
-    <img height="170" src="https://streak-stats.demolab.com?user=Day-Raval&hide_border=true&border_radius=12&background=F3F6FB&stroke=DDE3F0&ring=4553C9&fire=C2366B&currStreakNum=1B1F3A&sideNums=1B1F3A&currStreakLabel=4553C9&sideLabels=5A6182&dates=5A6182" alt="GitHub streak">
-  </picture>
+<p>
+  <a href="https://github.com/Day-Raval/finrag"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-1-dark.svg"><img width="49%" src="./assets/project-1-light.svg" alt="Annualyst: Ask questions about 30 SEC 10-K filings and get answers whose every figure is traced back to the filing."></picture></a>&nbsp;<a href="https://github.com/Day-Raval/Care-Transition-Copilot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-2-dark.svg"><img width="49%" src="./assets/project-2-light.svg" alt="Care Transition Copilot: From discharge risk to a clinician-reviewed transition plan: readmission risk, chart evidence and RAG-backed chat in one workspace."></picture></a>
+</p>
+<p>
+  <a href="https://github.com/Day-Raval/jd-resume-tailor"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-3-dark.svg"><img width="49%" src="./assets/project-3-light.svg" alt="JD Resume Tailor: Tailors a resume to one job description using only verified facts, and reports unsupported requirements as gaps."></picture></a>&nbsp;<a href="https://github.com/Day-Raval/FinSentry-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-4-dark.svg"><img width="49%" src="./assets/project-4-light.svg" alt="FinSentry AI: Production-style ML system for real-time card fraud detection and merchant risk scoring, with API observability and CI/CD."></picture></a>
 </p>
