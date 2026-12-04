@@ -48,6 +48,8 @@
 <a href="https://github.com/Day-Raval/AI-Agent-Skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-skills-fluid-dark.svg"><img width="49%" src="./assets/project-skills-fluid-light.svg" alt="AI Agent Skills: Reusable AI agent skills for real workflows in careers, finance, healthcare and the enterprise, where every output must be verifiable."></picture></a>&nbsp;<a href="https://github.com/Day-Raval/Wildlife_Detection"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-wildlife-fluid-dark.svg"><img width="49%" src="./assets/project-wildlife-fluid-light.svg" alt="Wildlife Detection & Segmentation (MS capstone): A deep learning pipeline built with PyTorch that identifies and localizes wildlife species in camera trap imagery, using COCO-format data."></picture></a>
 </p>
 
+<br>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/open-fluid-dark.svg">
   <img width="100%" src="./assets/open-fluid-light.svg" alt="Open to opportunities in Data Science, Machine Learning, and AI/ML Engineering. Let's build useful, responsible, and impactful technology.">
