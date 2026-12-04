@@ -15,18 +15,18 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg">
-  <img width="100%" src="./assets/about-light.svg" alt="Data Science • Machine Learning • Generative AI & LLMs • Agentic AI. What I bring: My work across data science, machine learning, generative AI, and agentic AI is grounded in hands-on internship experience: Kubernetes cost optimization at Aquila Clouds, scalable license plate recognition at Aunalytics, and machine learning research for NetFlow burst detection at KORE. Together, these experiences shape how I turn real-world challenges into practical, reliable solutions. How I approach problems: I start with the problem, people, and business context, then choose the right mix of data science, machine learning, and AI. From predictive models to LLMs and agentic workflows, I build solutions that are reliable, secure, maintainable, and measurable, with privacy and human oversight in mind.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg?v=2">
+  <img width="100%" src="./assets/about-light.svg?v=2" alt="Data Science • Machine Learning • Generative AI & LLMs • Agentic AI. What I bring: My work across data science, machine learning, generative AI, and agentic AI is grounded in hands-on internship experience: Kubernetes cost optimization at Aquila Clouds, scalable license plate recognition at Aunalytics, and machine learning research for NetFlow burst detection at KORE. Together, these experiences shape how I turn real-world challenges into practical, reliable solutions. How I approach problems: I start with the problem, people, and business context, then choose the right mix of data science, machine learning, and AI. From predictive models to LLMs and agentic workflows, I build solutions that are reliable, secure, maintainable, and measurable, with privacy and human oversight in mind.">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/growing-dark.svg">
-  <img width="100%" src="./assets/growing-light.svg" alt="How I'm growing — Measure and improve: evaluate model quality, retrieval, fairness, and regressions; use evidence to guide practical safeguards. Build agentic AI workflows: create and evaluate useful agents with dependable tools, clear guardrails, and thorough testing. Scale the foundations: deepen my knowledge of LLM fine-tuning, efficient model serving, and Kubernetes-native ML infrastructure for scalable, cost-aware workloads. Deliver and operate well: strengthen observability, traceability, and cost-aware practices for reliable production systems.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/growing-dark.svg?v=2">
+  <img width="100%" src="./assets/growing-light.svg?v=2" alt="How I'm growing — Measure and improve: evaluate model quality, retrieval, fairness, and regressions; use evidence to guide practical safeguards. Build agentic AI workflows: create and evaluate useful agents with dependable tools, clear guardrails, and thorough testing. Scale the foundations: deepen my knowledge of LLM fine-tuning, efficient model serving, and Kubernetes-native ML infrastructure for scalable, cost-aware workloads. Deliver and operate well: strengthen observability, traceability, and cost-aware practices for reliable production systems.">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/open-dark.svg">
-  <img width="100%" src="./assets/open-light.svg" alt="Open to opportunities in Data Science, Machine Learning, and AI/ML Engineering. Let's build useful, responsible, and impactful technology.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/open-dark.svg?v=2">
+  <img width="100%" src="./assets/open-light.svg?v=2" alt="Open to opportunities in Data Science, Machine Learning, and AI/ML Engineering. Let's build useful, responsible, and impactful technology.">
 </picture>
 
 <picture>
