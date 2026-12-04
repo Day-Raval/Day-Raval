@@ -35,11 +35,6 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <img width="100%" src="./assets/stack-light.svg" alt="Python, JavaScript, Java, C, C++, R, Linux, Git · FastAPI, React, Streamlit · Spark, Kafka, Airflow · PyTorch, TensorFlow, scikit-learn, pandas, NumPy, OpenCV, Hugging Face · PostgreSQL, MySQL, MongoDB, Neo4j, Redis · AWS, GCP, Azure, MLflow, Docker, Kubernetes, Terraform, Prometheus, Grafana, GitHub Actions · LangChain, LangGraph, LlamaIndex, CrewAI, ChromaDB, LangSmith · Tableau, Matplotlib, Seaborn, MATLAB, QGIS">
-</picture>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/title-3-dark.svg">
   <img width="100%" src="./assets/title-3-light.svg" alt="Featured Projects">
 </picture>
