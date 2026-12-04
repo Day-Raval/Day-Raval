@@ -21,7 +21,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/growing-dark.svg">
-  <img width="100%" src="./assets/growing-light.svg" alt="How I'm growing — Measure and improve: evaluate model quality, retrieval, fairness, and regressions; use evidence to guide practical safeguards. Build agentic AI workflows: create and evaluate useful agents with dependable tools, clear guardrails, and thorough testing. Scale the foundations: deepen my knowledge of Machine Learning Systems Implementation (MLSI), parallel computing, and HPC for large workloads. Deliver and operate well: strengthen observability, traceability, and cost-aware practices for reliable production systems.">
+  <img width="100%" src="./assets/growing-light.svg" alt="How I'm growing — Measure and improve: evaluate model quality, retrieval, fairness, and regressions; use evidence to guide practical safeguards. Build agentic AI workflows: create and evaluate useful agents with dependable tools, clear guardrails, and thorough testing. Scale the foundations: deepen my knowledge of LLM fine-tuning, efficient model serving, and Kubernetes-native ML infrastructure for scalable, cost-aware workloads. Deliver and operate well: strengthen observability, traceability, and cost-aware practices for reliable production systems.">
 </picture>
 
 <picture>
