@@ -30,8 +30,8 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/title-2-dark.svg">
-  <img width="100%" src="./assets/title-2-light.svg" alt="Skillset Portfolio">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-graph-dark.svg">
+  <img width="100%" src="./assets/stack-graph-light.svg" alt="...keep your existing alt text...">
 </picture>
 
 <picture>
